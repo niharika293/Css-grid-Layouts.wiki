@@ -22,7 +22,11 @@ Css -
 
 ![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/06648845-c513-4c2c-b826-169a12d024eb)
 
-Grid-template-cols => allocate the space b/w 2 grid items. 
-Grid-column-gap  => To give a gap b/w 2 cols.
-Grid-gap => grid-column-gap + grid-row-gap. 
+Grid-template-cols => allocate the space b/w 2 grid items. <br> 
+Grid-column-gap  => To give a gap b/w 2 cols. <br> 
+Grid-gap => grid-column-gap + grid-row-gap. <br>
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/c6ceae4b-95ce-4c46-a0ac-f3adff5ad3ff)
+
+
 
