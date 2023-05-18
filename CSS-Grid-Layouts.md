@@ -28,5 +28,18 @@ Grid-gap => grid-column-gap + grid-row-gap. <br>
 
 ![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/c6ceae4b-95ce-4c46-a0ac-f3adff5ad3ff)
 
+If we repeat our these 2 divs here, then we see the space is still equally distributed in the following sequence - 
+
+lorem80 (70 %) -> lorem40 (30%) -> lorem80 (70%)  -> lorem 40 (30%)
+
+Hence, we can adjust the spacings accordingly with the percentage values. 
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/973e9f59-eb7e-48e3-9676-a579a8c2f9ee)
+
+We can also divide the layout in 3 cols - grid-template-columns: 40% 30% 30%;
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/031ffbd0-6b44-4cab-9a52-77a41827ee1a)
+
+The 4th col. here will be occupying 40% of the space. 
 
 
