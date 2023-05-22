@@ -43,3 +43,5 @@ We can also divide the layout in 3 cols - grid-template-columns: 40% 30% 30%;
 The 4th col. here will be occupying 40% of the space. 
 
 
+
+
