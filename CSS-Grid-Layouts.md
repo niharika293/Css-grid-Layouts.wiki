@@ -59,21 +59,62 @@ The 4th col. here will be occupying 40% of the space.
 
 -  grid gap = row gap + col gap 
 - Set auto height of 100 px => means default height of the grid elements = 100px no matter what. grid-auto-rows: 100px;
-- 
+
 ![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/225f04c1-4fac-43dc-a46c-ea4a6c28be49)
 
 - just like flex, align / justify items or self-content is possible here too. 
 - Default = stretch.
-- 
+
 ![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/888ad68b-2464-410b-8db3-9535ae89e5aa)
 
 - Make item start from item 1 and span 3 cols.
 
-- 
-![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/f88d9adf-2c31-40e2-9923-87afd11b9166)
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/6ee5a35b-375a-48e8-98b3-4167834c8c14)
 
-- 
 ![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/c780b3c9-4427-4858-8aee-5c118f74047e)
+
+- Now do the same for rows - grid-row:1/3
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/6db4b050-9842-44f3-8132-7f43fe9e8f7c)
+
+Now, this is what we call as a 2D layout, achieving this thru flex is quite complicated. 
+
+- grid-column doesn't have to be a span always. if we give a single digit, then it means it's going to be there at that particular col. 
+
+.box2{
+        grid-column: 3;
+        grid-row: 1/3;
+}
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/48437bc5-d3ab-475c-8f09-12bfdc93a6cf)
+
+- .box3{
+        // align-self: stretch;
+        grid-column: 2/4;
+    }
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/8d115d07-7eb2-4c9e-acc4-a315f3996cb7)
+
+Grids can perform Overlapping as well, unlike flex!
+
+.box3 {
+    grid-column: 2/4;
+    grid-row: 1/3;
+}
+
+Box 3 will now overlap box 2, since we're starting it from row 1 and spanning till 3rd row. 
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/890b7d10-62a0-454c-9cb4-25a7b18642f9)
+
+Box 4 overlapping box 1 - 
+
+.box4{
+        grid-column: 1;
+        grid-row: 2/4;
+    }
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/0e95f50b-6723-47ee-a28a-fc083de383c4)
+
+- Hence, We can use grids and save our times in margins/ paddings etc!
 
 
 
