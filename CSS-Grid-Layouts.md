@@ -42,6 +42,43 @@ We can also divide the layout in 3 cols - grid-template-columns: 40% 30% 30%;
 
 The 4th col. here will be occupying 40% of the space. 
 
+- Recommended to use fraction {fr} units instead of % / px any other unit.
+- eg. Wrapper 2 - 9 divs -> lorem10
+
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/17a891c5-5771-4897-8891-764b908505e2)
+
+- Now, change one of the divs to lorem40 & observe the content coming out from the box, only because the height was fixed = 100px.
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/35c3afd5-0d63-4a26-b034-182e3ff75e9d)
+
+
+- To solve this, we'll use - grid-auto-rows: minmax(100px,auto); 
+- Height will be adjusted for all the grid items in the row where in we had an item which is having larger content than other neighboring elements.
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/cb4dee91-56fd-492d-9318-5cc3340c8b19)
+
+
+
+-  grid gap = row gap + col gap 
+- Set auto height of 100 px => means default height of the grid elements = 100px no matter what. grid-auto-rows: 100px;
+- 
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/225f04c1-4fac-43dc-a46c-ea4a6c28be49)
+
+- just like flex, align / justify items or self-content is possible here too. 
+- Default = stretch.
+- 
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/888ad68b-2464-410b-8db3-9535ae89e5aa)
+
+- Make item start from item 1 and span 3 cols.
+
+- 
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/f88d9adf-2c31-40e2-9923-87afd11b9166)
+
+- 
+![image](https://github.com/niharika293/Css-grid-Layouts/assets/40358458/c780b3c9-4427-4858-8aee-5c118f74047e)
+
+
+
+
+
 
 
 
